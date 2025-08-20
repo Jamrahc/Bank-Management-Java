@@ -44,7 +44,7 @@ The project is developed in Java and utilizes Java Swing for the graphical user 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/BankManagementSystem.git
+   git clone https://github.com/Jamrahc/Bank-Management-Java.git
    ```
 
 2. Navigate to the project directory:
@@ -64,6 +64,3 @@ Upon running the application, users are presented with a menu-driven interface t
 
 Contributions are welcome! If you'd like to enhance the project, please fork the repository, make your changes, and submit a pull request.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
